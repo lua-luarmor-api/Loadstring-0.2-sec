@@ -1,0 +1,390 @@
+return(function(...)local X={"oCy=","xvYpM/==";"DuTJlUX7Qs==","xgV/RgZr","Q4VLdSIYoUQld4QY";"oUXfR/==","D4TJoUWLDY2Y";"zpLG";"MtmNxU2K4uWIZETAQDLIltmM2DYm422e8U22oEmu8Du=";"doHp2UsIzSWZzu0i8uH=","8vXmW3ZCyAT5W/==";"D2Zkd2L6ZtWI2AZ1QvmCxohVRpQeqDTexBU48AIvz2LvMTLRyvcU4oHVR/==";"WE2CWE25xH==";"oUXcWg1=","4iQmyTZtyAT/x3ZF8EVAMgy=";"4S2FQ4TgQ27D","dgYPRoWDRgmUztH=","M3QCy3znqPXmyvS5832myAUeyBV5WodeWATcWozextde8vXmWv2PyP0PJv7tZpdPWDZmJvRCJDYTJFuUZguURpdpztxAWFQSWNVcxgu=";"M3QCyFweqph/Zl1IJF45zDhUqtHCqiZmRBXpRg7CyAYSWd==","oUX68AQT+s==","l3QCyuxTxs==","2C2NluX9lUXdDCIzoUZYd/==";"d224DUX7DTW72u4=","xEY6xs==","4U2ND4T4oUZYdU7Y2s==";"WEYGWd==";"dEXt8CQmdA2pxFzi","dgYPRoW7yUQwW4xeRod/Z/=="}for U,Y in ipairs({{1;28},{1;7},{8,28}})do while Y[1]<Y[2]do X[Y[1]],X[Y[2]],Y[1],Y[2]=X[Y[2]],X[Y[1]],Y[1]+1,Y[2]-1 end end local function U(U)return X[U-47204]end do local U=X local Y=string.len local g=table.insert local m=math.floor local v=string.sub local B=string.char local J=table.concat local j={o=23;c=44,n=58;P=50,R=24,h=8,L=1;g=22,v=6,C=52,I=49,B=34;M=26,Q=17;Y=5,["9"]=15;X=61,j=59,N=2,e=47,K=10;b=42,z=12,D=19;Z=13;["0"]=60;m=33;x=29,q=11;a=63,l=18,d=16;p=51;T=37;F=3,E=54,["/"]=48;u=4,["2"]=21;G=45;J=14;U=53,W=25,i=55,["+"]=30,V=57;w=40;S=36;["4"]=20;r=43;O=62;A=38,["7"]=9;["6"]=41;["5"]=46,["3"]=7;y=28,t=35,["1"]=56,H=32,k=31,s=0;f=39;["8"]=27}local i=type for X=1,#U,1 do local p=U[X]if i(p)=="string"then local i=Y(p)local L={}local O=1 local Q=0 local N=0 while O<=i do local X=v(p,O,O)local U=j[X]if U then Q=Q+U*64^(3-N)N=N+1 if N==4 then N=0 local X=m(Q/65536)local U=m((Q%65536)/256)local Y=Q%256 g(L,B(X,U,Y))Q=0 end elseif X=="="then g(L,B(m(Q/65536)))if O>=i or v(p,O+1,O+1)~="="then g(L,B(m((Q%65536)/256)))end break end O=O+1 end U[X]=J(L)end end end return(function(X,g,m,v,B,J,j,O,i,N,s,L,Y,C,Q,p)L,O,C,p,Q,Y,N,s,i=function()O=1+O p[O]=1 return O end,0,function(X)p[X]=p[X]-1 if 0==p[X]then p[X],i[X]=nil,nil end end,{},function(X)for U=1,#X,1 do p[X[U]]=1+p[X[U]]end if m then local Y=m(true)local g=B(Y)g[U(47231)],g[U(47217)],g[U(47225)]=X,N,function()return 2239115 end return Y else return v({},{[U(47217)]=N;[U(47231)]=X,[U(47225)]=function()return 2239115 end})end end,function(Y,m,v,B)local W,s,Z,w,O,k,d,Q,p,C,H,a,i,j,L,N,l while Y do if Y<11521262 then if Y<10224787 then if Y<6760797 then L=U(47224)p=Y i=m O=X[L]Y=O and 16644116 or 6954038 Q=O else j=Q Y=p Y=Q and 11223314 or 11904395 end else L=U(47210)l=U(47205)H=U(47208)a=true W=true C=U(47228)N=U(47211)Q=j Y=U(47226)d=2 k=U(47206)Z=U(47216)p=U(47227)O={L,N,C}L=U(47218)C=U(47214)s=U(47220)w=U(47223)N=U(47219)j={[p]=O,[L]=N,[C]=s,[H]=w,[l]=d,[Z]=W,[k]=a}L=U(47230)O=U(47209)Q[Y]=j N=U(47232)Q=nil j=U(47222)Y=X[j]p=X[O]N=p[N]O={N(p,L)}p=U(47213)j=Y(g(O))Y=j()N=U(47232)j=X[p]p=U(47207)L=U(47229)Y=j[p]p=.2 O=U(47209)j=Y(p)j=U(47222)Y=X[j]p=X[O]N=p[N]O={N(p,L)}j=Y(g(O))Y=j()j={}Y=X[U(47221)]end else if Y<13529855 then p=U(47212)Q=X[p]j=Q Y=11223314 else L=U(47224)Y=6954038 O=X[L]L=O()Q=L end end end Y=#B return g(j)end,function(X)local U,Y=1,X[1]while Y do p[Y],U=p[Y]-1,U+1 if p[Y]==0 then p[Y],i[Y]=nil,nil end Y=X[U]end end,function(X,U)local g=Q(U)local m=function(...)return Y(X,{...},U,g)end return m end,{}return(s(5536967,{}))(g(j))end)(getfenv and getfenv()or _ENV,unpack or table[U(47215)],newproxy,setmetatable,getmetatable,select,{...})end)(...)
+-- ============================================================
+-- AUTO GRAB GUI — beautiful "UNREADY / READY" floating pill
+-- Extracted from Done.lua (StealProgressGui), enhanced visually.
+-- The whole pill IS the progress bar; it fills while stealing
+-- and flips UNREADY -> READY. Tapping it toggles Auto Steal.
+-- Steal a Brainrot.
+-- ============================================================
+repeat task.wait() until game:IsLoaded()
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local TS = game:GetService("TweenService")
+local UIS = game:GetService("UserInputService")
+local LP = Players.LocalPlayer
+
+-- ============================================================
+-- MINIMAL STEAL STATE (from Done.lua, needed by the bar)
+-- ============================================================
+local Steal = {
+	AutoStealEnabled=false, StealRadius=55, StealDuration=0.2,
+	Mode="half", -- locked to half autograb
+	HalfFireRange=10, HalfHoldMin=1.3, HalfHoldMax=2.6, HalfEntryDelay=0.3,
+	Data={}
+}
+local isStealing = false
+local stealStartTime = nil
+local autoConn = nil
+local progressFill, progressPct
+
+local function isMyPlotByName(plotName)
+	local plots=workspace:FindFirstChild("Plots"); if not plots then return false end
+	local plot=plots:FindFirstChild(plotName); if not plot then return false end
+	local sign=plot:FindFirstChild("PlotSign")
+	if sign then local yb=sign:FindFirstChild("YourBase"); if yb and yb:IsA("BillboardGui") then return yb.Enabled==true end end
+	return false
+end
+
+local function findNearestPrompt()
+	local char=LP.Character; if not char then return nil end
+	local root=char:FindFirstChild("HumanoidRootPart") or char:FindFirstChild("UpperTorso") or char:FindFirstChild("Torso")
+	if not root then return nil end
+	local plots=workspace:FindFirstChild("Plots"); if not plots then return nil end
+	local nearest,dist=nil,math.huge
+	for _,plot in ipairs(plots:GetChildren()) do
+		if plot:IsA("Model") and not isMyPlotByName(plot.Name) then
+			local pods=plot:FindFirstChild("AnimalPodiums")
+			if pods then
+				for _,pod in ipairs(pods:GetChildren()) do
+					local base=pod:FindFirstChild("Base")
+					local sp=base and base:FindFirstChild("Spawn")
+					if sp then
+						local d=(sp.Position-root.Position).Magnitude
+						if d<=Steal.StealRadius and d<dist then
+							local found=nil
+							local att=sp:FindFirstChild("PromptAttachment")
+							if att then for _,pr in ipairs(att:GetChildren()) do if pr:IsA("ProximityPrompt") and pr.ActionText and pr.ActionText:find("Steal") then found=pr end end end
+							if not found then for _,pr in ipairs(sp:GetDescendants()) do if pr:IsA("ProximityPrompt") and pr.ActionText and pr.ActionText:find("Steal") then found=pr end end end
+							if found then nearest,dist=found,d end
+						end
+					end
+				end
+			end
+		end
+	end
+	return nearest
+end
+
+local function _promptDist(prompt)
+	local char=LP.Character; if not char then return math.huge end
+	local root=char:FindFirstChild("HumanoidRootPart") or char:FindFirstChild("UpperTorso") or char:FindFirstChild("Torso")
+	if not root then return math.huge end
+	local part=prompt.Parent
+	if part and part:IsA("Attachment") then part=part.Parent end
+	if part and part:IsA("BasePart") then return (part.Position-root.Position).Magnitude end
+	local ok,cf=pcall(function() return prompt.Parent and prompt.Parent.WorldPosition end)
+	if ok and cf then return (cf-root.Position).Magnitude end
+	return math.huge
+end
+
+local function executeSteal(prompt)
+	if isStealing then return end
+	if not Steal.Data[prompt] then
+		Steal.Data[prompt]={hold={},trigger={},ready=true}
+		if getconnections then
+			for _,c in ipairs(getconnections(prompt.PromptButtonHoldBegan)) do if c.Function then table.insert(Steal.Data[prompt].hold,c.Function) end end
+			for _,c in ipairs(getconnections(prompt.Triggered)) do if c.Function then table.insert(Steal.Data[prompt].trigger,c.Function) end end
+		end
+	end
+	local data=Steal.Data[prompt]; if not data.ready then return end
+	data.ready=false; isStealing=true; stealStartTime=tick()
+	if Steal.Mode=="half" then
+		task.spawn(function()
+			for _,fn in ipairs(data.hold) do task.spawn(fn) end
+			task.wait(Steal.HalfHoldMin)
+			local inRange=_promptDist(prompt)<=Steal.HalfFireRange
+			while true do
+				local el=tick()-stealStartTime
+				if el>Steal.HalfHoldMax or not prompt.Parent then break end
+				if _promptDist(prompt)<=Steal.HalfFireRange then
+					if not inRange then task.wait(Steal.HalfEntryDelay) end
+					for _,fn in ipairs(data.trigger) do task.spawn(fn) end; break
+				end
+				task.wait()
+			end
+			task.wait(0.05); data.ready=true; isStealing=false
+		end)
+	else
+		task.spawn(function()
+			for _,fn in ipairs(data.hold) do task.spawn(fn) end
+			local el=0; while el<Steal.StealDuration do el=el+task.wait() end
+			for _,fn in ipairs(data.trigger) do task.spawn(fn) end
+			task.wait(0.05); data.ready=true; isStealing=false
+		end)
+	end
+end
+
+local function startAutoSteal()
+	if autoConn then return end
+	autoConn=RunService.Heartbeat:Connect(function()
+		if not Steal.AutoStealEnabled or isStealing then return end
+		local p=findNearestPrompt(); if p then executeSteal(p) end
+	end)
+end
+
+local function stopAutoSteal()
+	if autoConn then autoConn:Disconnect(); autoConn=nil end
+	isStealing=false
+end
+_G.AutoSteal = Steal
+
+-- ============================================================
+-- BEAUTIFIED GUI with background image, gradient fill, shimmer, glow
+-- Fill completes in 0.2 sec, but HalfHoldMin stays 1.3 sec
+-- ============================================================
+do
+	local _oldSPG = LP.PlayerGui:FindFirstChild("StealProgressScreenGui")
+	if _oldSPG then _oldSPG:Destroy() end
+	local spScreenGui=Instance.new("ScreenGui")
+	spScreenGui.Name="StealProgressScreenGui";spScreenGui.ResetOnSpawn=false
+	spScreenGui.DisplayOrder=200;spScreenGui.IgnoreGuiInset=true
+	spScreenGui.ZIndexBehavior=Enum.ZIndexBehavior.Sibling
+	spScreenGui.Parent=LP.PlayerGui
+
+	-- Main frame – transparent to show background image
+	local spFrame=Instance.new("Frame",spScreenGui)
+	spFrame.Name="StealProgressGui"
+	spFrame.Size=UDim2.new(0,320,0,24)
+	spFrame.Position=UDim2.new(0.5,0,1,-90)
+	spFrame.AnchorPoint=Vector2.new(0.5,1)
+	spFrame.BackgroundTransparency=1
+	spFrame.BorderSizePixel=0;spFrame.Active=true;spFrame.Visible=true
+	spFrame.ZIndex=300;spFrame.ClipsDescendants=true
+	Instance.new("UICorner",spFrame).CornerRadius=UDim.new(1,0)
+
+	-- Shadow (glow) behind the pill
+	local shadow=Instance.new("Frame",spScreenGui)
+	shadow.Name="PillShadow"
+	shadow.Size=UDim2.new(0,330,0,30)
+	shadow.Position=UDim2.new(0.5,0,1,-87)
+	shadow.AnchorPoint=Vector2.new(0.5,1)
+	shadow.BackgroundColor3=Color3.fromRGB(255,255,255)
+	shadow.BackgroundTransparency=0.8
+	shadow.BorderSizePixel=0
+	shadow.ZIndex=299
+	local shadowCorner=Instance.new("UICorner",shadow)
+	shadowCorner.CornerRadius=UDim.new(1,0)
+	local shadowBlur=Instance.new("BlurEffect",shadow)
+	shadowBlur.Size=8
+	shadow.ClipsDescendants=true  -- keep blur inside
+
+	-- Background image (the entire pill background)
+	local bgImage=Instance.new("ImageLabel",spFrame)
+	bgImage.Name="BgImage"
+	bgImage.Size=UDim2.new(1,0,1,0)
+	bgImage.Position=UDim2.new(0,0,0,0)
+	bgImage.BackgroundTransparency=1
+	bgImage.Image="rbxassetid://115292342024385"
+	bgImage.ZIndex=300
+	bgImage.ScaleType=Enum.ScaleType.Slice
+	bgImage.SliceCenter=Rect.new(4,4,4,4)
+
+	-- Outer border with glow effect
+	local border=Instance.new("UIStroke",spFrame)
+	border.Color=Color3.fromRGB(255,255,255)
+	border.Thickness=2
+	border.Transparency=0.3
+	border.ApplyStrokeMode=Enum.ApplyStrokeMode.Border
+
+	-- Inner glassy overlay (shine effect – moving)
+	local shine=Instance.new("Frame",spFrame)
+	shine.Name="Shine"
+	shine.Size=UDim2.new(0.5,0,1,0)
+	shine.Position=UDim2.new(-0.5,0,0,0)
+	shine.BackgroundColor3=Color3.fromRGB(255,255,255)
+	shine.BackgroundTransparency=0.6
+	shine.BorderSizePixel=0
+	shine.ZIndex=302
+	shine.ClipsDescendants=true
+	local shineCorner=Instance.new("UICorner",shine)
+	shineCorner.CornerRadius=UDim.new(1,0)
+	-- Animate shine from left to right continuously
+	task.spawn(function()
+		while true do
+			shine.Position=UDim2.new(-0.5,0,0,0)
+			TS:Create(shine,TweenInfo.new(1.2,Enum.EasingStyle.Linear),{Position=UDim2.new(1.5,0,0,0)}):Play()
+			task.wait(1.2)
+		end
+	end)
+
+	-- Progress fill – blood red gradient
+	local spFill=Instance.new("Frame",spFrame)
+	spFill.Name="ProgressFill"
+	spFill.Size=UDim2.new(0,0,1,-6)
+	spFill.Position=UDim2.new(0,3,0,3)
+	spFill.BackgroundColor3=Color3.fromRGB(200,0,0)
+	spFill.BackgroundTransparency=0
+	spFill.BorderSizePixel=0
+	spFill.ZIndex=301
+	spFill.ClipsDescendants=true
+	local fillCorner=Instance.new("UICorner",spFill)
+	fillCorner.CornerRadius=UDim.new(1,0)
+	-- Gradient: dark red to bright red
+	local gradient=Instance.new("UIGradient",spFill)
+	gradient.Color=ColorSequence.new{
+		ColorSequenceKeypoint.new(0, Color3.fromRGB(120,0,0)),
+		ColorSequenceKeypoint.new(0.5, Color3.fromRGB(200,0,0)),
+		ColorSequenceKeypoint.new(1, Color3.fromRGB(255,60,60))
+	}
+	gradient.Rotation=90  -- horizontal
+
+	-- Text label with shadow
+	local spPct=Instance.new("TextLabel",spFrame)
+	spPct.Size=UDim2.new(1,-28,1,0)
+	spPct.Position=UDim2.new(0,14,0,0)
+	spPct.BackgroundTransparency=1
+	spPct.Text="UNREADY"
+	spPct.TextColor3=Color3.fromRGB(255,255,255)
+	spPct.Font=Enum.Font.GothamBold
+	spPct.TextSize=14
+	spPct.TextStrokeTransparency=0.5
+	spPct.TextStrokeColor3=Color3.fromRGB(0,0,0)
+	spPct.TextXAlignment=Enum.TextXAlignment.Center
+	spPct.TextYAlignment=Enum.TextYAlignment.Center
+	spPct.ZIndex=304
+	-- Add a subtle glow to text (duplicate behind)
+	local textShadow=spPct:Clone()
+	textShadow.Name="TextShadow"
+	textShadow.Parent=spFrame
+	textShadow.TextColor3=Color3.fromRGB(0,0,0)
+	textShadow.TextStrokeTransparency=1
+	textShadow.TextTransparency=0.8
+	textShadow.ZIndex=303
+	textShadow.Position=UDim2.new(0,14,0,1)  -- slight offset
+
+	progressFill=spFill
+	progressPct=spPct
+
+	-- Toggle button (invisible, covers whole pill)
+	local spToggleBtn=Instance.new("TextButton",spFrame)
+	spToggleBtn.Name="ToggleGUIBtn"
+	spToggleBtn.Size=UDim2.new(1,0,1,0)
+	spToggleBtn.BackgroundTransparency=1
+	spToggleBtn.Text=""
+	spToggleBtn.AutoButtonColor=false
+	spToggleBtn.ZIndex=310
+	local _spWasDragged=false
+	spToggleBtn.Activated:Connect(function()
+		if _spWasDragged then return end
+		local base=spFrame.Size
+		TS:Create(spFrame,TweenInfo.new(0.08),{Size=UDim2.new(base.X.Scale,base.X.Offset*0.95,base.Y.Scale,base.Y.Offset*0.9)}):Play()
+		task.delay(0.1,function() TS:Create(spFrame,TweenInfo.new(0.16,Enum.EasingStyle.Back),{Size=base}):Play() end)
+	end)
+
+	-- drive fill/label with smooth lerp, fill completes in 0.2 sec
+	local FILL_DURATION = 0.2
+	local _lastPct=0
+	RunService.RenderStepped:Connect(function()
+		if not spFrame.Visible then return end
+		local pct=0
+		if isStealing and stealStartTime then
+			pct=math.clamp((tick()-stealStartTime)/FILL_DURATION,0,1)
+		elseif Steal.AutoStealEnabled then
+			pct=(findNearestPrompt() and 1 or 0)
+		end
+		_lastPct=_lastPct+(pct-_lastPct)*0.2
+		local f=math.clamp(_lastPct,0,1)
+		spFill.Size=UDim2.new(f,-6*f,1,-6)
+		if _lastPct>=0.87 then
+			spPct.Text="READY"
+			spPct.TextColor3=Color3.fromRGB(120,255,140)
+			textShadow.TextColor3=Color3.fromRGB(0,0,0)
+		else
+			spPct.Text="UNREADY"
+			spPct.TextColor3=Color3.fromRGB(255,255,255)
+			textShadow.TextColor3=Color3.fromRGB(0,0,0)
+		end
+	end)
+
+	-- drag handling with off-screen clamp
+	local dragging,dragStart,startPos=false,nil,nil
+	spToggleBtn.InputBegan:Connect(function(inp)
+		if inp.UserInputType==Enum.UserInputType.MouseButton1 or inp.UserInputType==Enum.UserInputType.Touch then
+			dragging=true;_spWasDragged=false;dragStart=inp.Position;startPos=spFrame.Position
+			inp.Changed:Connect(function() if inp.UserInputState==Enum.UserInputState.End then dragging=false end end)
+		end
+	end)
+	UIS.InputChanged:Connect(function(inp)
+		if not dragging then return end
+		if inp.UserInputType==Enum.UserInputType.MouseMovement or inp.UserInputType==Enum.UserInputType.Touch then
+			local dx=inp.Position.X-dragStart.X
+			local dy=inp.Position.Y-dragStart.Y
+			if math.abs(dx)>5 or math.abs(dy)>5 then _spWasDragged=true end
+			local cam=workspace.CurrentCamera
+			local vp=cam and cam.ViewportSize or Vector2.new(1000,1000)
+			local sz=spFrame.AbsoluteSize
+			local newXScalePx=startPos.X.Scale*vp.X
+			local newX=math.clamp(newXScalePx+startPos.X.Offset+dx,sz.X/2,vp.X-sz.X/2)
+			local newY=math.clamp(startPos.Y.Scale*vp.Y+startPos.Y.Offset+dy,sz.Y,vp.Y)
+			spFrame.Position=UDim2.new(startPos.X.Scale,newX-newXScalePx,startPos.Y.Scale,newY-startPos.Y.Scale*vp.Y)
+			-- move shadow with it
+			shadow.Position=UDim2.new(spFrame.Position.X.Scale,spFrame.Position.X.Offset,spFrame.Position.Y.Scale,spFrame.Position.Y.Offset+3)
+		end
+	end)
+	-- Sync shadow position on any move
+	local function updateShadow()
+		shadow.Position=UDim2.new(spFrame.Position.X.Scale,spFrame.Position.X.Offset,spFrame.Position.Y.Scale,spFrame.Position.Y.Offset+3)
+	end
+	spFrame:GetPropertyChangedSignal("Position"):Connect(updateShadow)
+	updateShadow()
+
+	_G._CursedSetProgressBarVisible=function(v) spFrame.Visible=v; shadow.Visible=v end
+end
+
+-- half autograb always on
+Steal.AutoStealEnabled=true
+pcall(startAutoSteal)
+
+-- ============================================================
+-- ANTI‑DIE — ALWAYS ENABLED
+-- Prevents death: instantly restores health if it hits 0,
+-- and replaces the humanoid on death.
+-- ============================================================
+do
+	local Workspace = game:GetService("Workspace")
+	local connections = {}
+
+	local function enableAntiDie()
+		local char = LP.Character
+		if not char then return end
+		local hum = char:FindFirstChildOfClass("Humanoid")
+		if not hum then return end
+
+		-- Health monitor: keep health at max if it drops to 0 or below
+		local healthConn = hum:GetPropertyChangedSignal("Health"):Connect(function()
+			if hum.Health <= 0 then
+				hum.Health = hum.MaxHealth
+			end
+		end)
+		table.insert(connections, healthConn)
+
+		-- Death handler: replace the dead humanoid with a fresh one
+		local diedConn = hum.Died:Connect(function()
+			task.wait()  -- wait a frame for death animation
+			pcall(function()
+				local newHum = Instance.new("Humanoid")
+				newHum.Name = "Humanoid"
+				newHum.Parent = char
+				if Workspace.CurrentCamera then
+					Workspace.CurrentCamera.CameraSubject = newHum
+				end
+				hum:Destroy()
+			end)
+		end)
+		table.insert(connections, diedConn)
+	end
+
+	local function setup()
+		for _, conn in pairs(connections) do
+			pcall(conn.Disconnect, conn)
+		end
+		connections = {}
+		enableAntiDie()
+	end
+
+	setup()
+	LP.CharacterAdded:Connect(function()
+		task.wait(0.1)
+		setup()
+	end)
+end
